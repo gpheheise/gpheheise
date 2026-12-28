@@ -4,14 +4,14 @@
     "url": "https://labs.hackthebox.com/api/v4/user/profile/basic/378794",
     "status": 200,
     "content_type": "application/json",
-    "snippet": "{\"profile\":{\"id\":378794,\"sso_id\":true,\"name\":\"0x01r3ddw4rf\",\"system_owns\":77,\"user_owns\":94,\"user_bloods\":0,\"system_bloods\":0,\"challenge_bloods\":0,\"team\":{\"id\":4231,\"name\":\"LHIND\",\"ranking\":190,\"avatar\":\"\\/teams\\/dd1016d"
+    "snippet": "{\"profile\":{\"id\":378794,\"sso_id\":true,\"name\":\"0x01r3ddw4rf\",\"system_owns\":77,\"user_owns\":94,\"user_bloods\":0,\"system_bloods\":0,\"challenge_bloods\":0,\"team\":{\"id\":4231,\"name\":\"LHIND\",\"ranking\":186,\"avatar\":\"\\/teams\\/dd1016d"
   },
   "prolabs": {
     "ok": true,
     "url": "https://labs.hackthebox.com/api/v4/prolabs",
     "status": 200,
     "content_type": "application/json",
-    "snippet": "{\"status\":true,\"data\":{\"count\":33,\"labs\":[{\"id\":22,\"name\":\"Puppet\",\"release_at\":\"2025-09-30T13:03:32.000000Z\",\"pro_machines_count\":3,\"pro_flags_count\":4,\"state\":\"free\",\"mini\":true,\"identifier\":\"PUPPET\",\"content_id\":\"9f30"
+    "snippet": "{\"status\":true,\"data\":{\"count\":18,\"labs\":[{\"id\":22,\"name\":\"Puppet\",\"release_at\":\"2025-09-30T13:03:32.000000Z\",\"pro_machines_count\":3,\"pro_flags_count\":4,\"state\":\"free\",\"mini\":true,\"identifier\":\"PUPPET\",\"content_id\":\"9f30"
   },
   "fortresses": {
     "ok": true,
@@ -44,7 +44,7 @@
     }
   },
   "extras": {
-    "prolabs": "11/33",
+    "prolabs": "11/18",
     "fortresses": "6/6",
     "completed": [
       "Dante",
